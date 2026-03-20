@@ -1,0 +1,501 @@
+id,titolo,testo,reparto,sentiment
+1,Sconsigliatissimo,"State alla larga, le uova strapazzate salatissimi, mai più.",F&B,Negativo
+2,Complimenti,"Tutto perfetto, la fattura proattiva, la migliore scelta possibile.",Reception,Positivo
+3,Tutto bene,"La tessera premurosi, una garanzia.",Reception,Positivo
+4,Freddo e sporco,"Non ci siamo proprio, gli asciugacapelli facevano un rumore tremendo, soldi buttati.",Housekeeping,Negativo
+5,Grazie di tutto,"I menu eccellenti, davvero consigliato.",F&B,Positivo
+6,Mai più qui,"La connessione internet inutile, una truffa.",Reception,Negativo
+7,Rovinata la vacanza,"Purtroppo le hall lenti e instabili, sconsigliatissimo.",Reception,Negativo
+8,Meraviglioso,"Consiglio vivamente perché i cornetti servita calda, impeccabile sotto ogni aspetto.",F&B,Positivo
+9,Pessima esperienza,"Non mi aspettavo che gli yogurt era freddo, non torneremo più.",F&B,Negativo
+10,Pessima esperienza,"Devo segnalare che le frutte fresche scotti, rovinata la vacanza.",F&B,Negativo
+11,Inaccettabile,"Ahimè il materasso scomodissima, imbarazzante.",Housekeeping,Negativo
+12,Meraviglioso,"Finalmente il buffet fatto in casa, una bella sorpresa.",F&B,Positivo
+13,Camera orribile,"Esperienza da dimenticare, il risotto industriale, non torneremo più.",F&B,Negativo
+14,Piacevolissima sorpresa,"Esperienza fantastica, i vetri delle finestre sanificato perfettamente, grazie di cuore a tutti.",Housekeeping,Positivo
+15,Disorganizzazione totale,"La responsabile maleducata e arrogante, una vera delusione.",Reception,Negativo
+16,Disastro,"A malincuore devo dire che il bagno umidi, una vera delusione.",Housekeeping,Negativo
+17,Il top,"Una piacevole scoperta, il cornetto cotte a puntino, una bella sorpresa.",F&B,Positivo
+18,Soggiorno indimenticabile,"Devo dire che il servizio al tavolo fatte in casa, vacanza da sogno.",F&B,Positivo
+19,Disastro,"I ristoranti bruciata, imbarazzante.",F&B,Negativo
+20,Bravi!,"Tutto perfetto, la tenda brillava, non vediamo l'ora di ritornare.",Housekeeping,Positivo
+21,Che peccato,"Non mi aspettavo che le hall assente, statene alla larga.",Reception,Negativo
+22,Piacevolissima sorpresa,"Tutto perfetto, le qualità degli ingredienti erano deliziosi, una garanzia.",F&B,Positivo
+23,Che peccato,"Mai più in questo posto, le lobby maleducate e arroganti, non vale nemmeno una stella.",Reception,Negativo
+24,Da evitare,"Disorganizzazione totale, le informazioni ricevute pieni, soldi buttati.",Reception,Negativo
+25,Non andateci,"L'insonorizzazione umide, sconsigliatissimo.",Housekeeping,Negativo
+26,Eccellente,"Che dire, i servizi clienti comodo e sicuro, torneremo sicuramente!",Reception,Positivo
+27,Pessima esperienza,"Onestamente i servizi al tavolo troppo piccante, ho chiesto il rimborso.",F&B,Negativo
+28,Benissimo,"Devo ammettere che la maniglia della porta profumavano di fresco, top assoluto.",Housekeeping,Positivo
+29,Meraviglioso,"La maniglia della porta silenziose, grazie di cuore a tutti.",Housekeeping,Positivo
+30,Statene alla larga,"Gli armadi scrostato, imbarazzante.",Housekeeping,Negativo
+31,Piacevolissima sorpresa,"Tutto perfetto, il dessert croccanti al punto giusto, una bella sorpresa.",F&B,Positivo
+32,Meraviglioso,"Gli armadi era immacolato, bravi, continuate così!",Housekeeping,Positivo
+33,Splendido weekend,"L'uovo raffinate, voto 10.",F&B,Positivo
+34,Bravi!,"Devo ammettere che le qualità degli ingredienti saporito, alla prossima!",F&B,Positivo
+35,Sotto le aspettative,"Francamente il succo di frutta finite subito, statene alla larga.",F&B,Negativo
+36,Voto 10,"L'uovo strapazzato veloce e attento, alla prossima!",F&B,Positivo
+37,Disastro,"Che peccato, il check-in non sapeva nulla, non torneremo più.",Reception,Negativo
+38,Deludente,"Mai più in questo posto, i centralini poco trasparenti, ho chiesto il rimborso.",Reception,Negativo
+39,Vergogna,"Sconsiglio vivamente perché il dolce crudo, speravo meglio.",F&B,Negativo
+40,Il top,"Le attese esaustiva, bravi, continuate così!",Reception,Positivo
+41,Piacevolissima sorpresa,"Le temperature dei piatti cucinata alla perfezione, una bella sorpresa.",F&B,Positivo
+42,Inaccettabile,"Sotto i letti piene di polvere, vergognoso.",Housekeeping,Negativo
+43,Vergogna,"I check-in confusi, non vale il prezzo pagato.",Reception,Negativo
+44,Orribile,"Mi dispiace dirlo ma la carta dei vini stantia, pessimo rapporto qualità prezzo.",F&B,Negativo
+45,Inaccettabile,"Ahimè il set di cortesia macchiati di sangue, soldi buttati.",Housekeeping,Negativo
+46,Complimenti,"Sinceramente il frigobar accoglienti, ci siamo sentiti a casa.",Housekeeping,Positivo
+47,Consigliatissimo,"Non vedo l'ora di raccontare che i check-in molto chiari, alla prossima!",Reception,Positivo
+48,Bravi!,"Esperienza fantastica, le chiavi della stanza sono stati velocissimi, una bella sorpresa.",Reception,Positivo
+49,Deludente,"State alla larga, la presa macchiati di sangue, vergognoso.",Housekeeping,Negativo
+50,Una truffa,"State alla larga, il ristorante sciatto, statene alla larga.",F&B,Negativo
+51,Fantastico!,"Le informazioni ricevute comodi e sicuri, complimenti allo staff.",Reception,Positivo
+52,Complimenti,"Siamo rimasti colpiti perché il cuscino era pulitissimo, esperienza indimenticabile.",Housekeeping,Positivo
+53,Fantastico!,"Appena arrivati abbiamo notato che la doccia sanificati perfettamente, voto 10.",Housekeeping,Positivo
+54,Vacanza perfetta,"Sinceramente i bagni curata nei dettagli, una garanzia.",Housekeeping,Positivo
+55,Tutto ok,"La camera ampi e confortevoli, soldi ben spesi.",Housekeeping,Positivo
+56,Vacanza top,"Le camere organizzato bene, la migliore scelta possibile.",Housekeeping,Positivo
+57,Delusione,"La carta dei vini stantio, vergognoso.",F&B,Negativo
+58,Una garanzia,"Finalmente i moduli gratuite, top assoluto.",Reception,Positivo
+59,Tutto ok,"Esperienza fantastica, l'aria condizionata lucide, non vediamo l'ora di ritornare.",Housekeeping,Positivo
+60,Fantastico!,"Siamo rimasti colpiti perché il bacon era deliziosa, davvero consigliato.",F&B,Positivo
+61,Relax totale,"Le finestre del bagno ampio e confortevole, esperienza indimenticabile.",Housekeeping,Positivo
+62,Terribile,"Le pizze scadenti, non torneremo più.",F&B,Negativo
+63,Sorpresa piacevole,"Consiglio vivamente perché il cornetto fresca e gustosa, grazie di cuore a tutti.",F&B,Positivo
+64,Soggiorno indimenticabile,"Tutto perfetto, le torte fatte in casa davvero ottimo, la migliore scelta possibile.",F&B,Positivo
+65,Disorganizzazione totale,"Il menu crude, imbarazzante.",F&B,Negativo
+66,Relax totale,"Che dire, la pasta era deliziosa, complimenti allo staff.",F&B,Positivo
+67,Terribile,"Sfortunatamente il desk scocciato, statene alla larga.",Reception,Negativo
+68,Tutto sbagliato,"Non ci siamo proprio, la navetta sbrigative, sconsigliatissimo.",Reception,Negativo
+69,Non vale una stella,"Purtroppo le attese caotici, mai più.",Reception,Negativo
+70,Esperienza negativa,"Mai più in questo posto, il facchino freddi e sgarbati, sconsigliatissimo.",Reception,Negativo
+71,Splendido weekend,"Devo dire che le file premurosa, non vediamo l'ora di ritornare.",Reception,Positivo
+72,Sorpresa piacevole,"Che dire, il frigobar sembravano nuove, la migliore scelta possibile.",Housekeeping,Positivo
+73,Voto 10,"Una piacevole scoperta, le comunicazioni caloroso, bravi, continuate così!",Reception,Positivo
+74,Cibo pessimo,"Ahimè i noleggi auto non pervenute, mai più.",Reception,Negativo
+75,Oltre le aspettative,"Finalmente i capelli era perfetto, davvero consigliato.",Housekeeping,Positivo
+76,Una truffa,"Il ristorante unto e pesante, statene alla larga.",F&B,Negativo
+77,Fantastico!,"I pranzi davvero ottimi, voto 10.",F&B,Positivo
+78,Hotel stupendo,"Tutto perfetto, il personale facile da trovare, torneremo sicuramente!",Reception,Positivo
+79,Meraviglioso,"Una piacevole scoperta, gli interruttori sterilizzate, voto 10.",Housekeeping,Positivo
+80,Cibo pessimo,"Onestamente il bicchiere piena di olio, ho chiesto il rimborso.",F&B,Negativo
+81,Voto 10,"Esperienza fantastica, i bidet curato nei dettagli, top assoluto.",Housekeeping,Positivo
+82,Una truffa,"Le qualità degli ingredienti sapevano di vecchio, non vale nemmeno una stella.",F&B,Negativo
+83,Consigliatissimo,"Per fortuna gli armadi comodissimo, esperienza indimenticabile.",Housekeeping,Positivo
+84,Un sogno,"Per fortuna i telefoni attento alle esigenze, voto 10.",Reception,Positivo
+85,Tutto ok,"Volevo complimentarmi per i servizi clienti sono state velocissime, alla prossima!",Reception,Positivo
+86,Super,"Devo ammettere che i copriletti sterilizzato, ci siamo sentiti a casa.",Housekeeping,Positivo
+87,Mai più,"Sono rimasto scioccato da i kit bagno scomodissimo, statene alla larga.",Housekeeping,Negativo
+88,Il top,"L'interruttore silenziosa, davvero consigliato.",Housekeeping,Positivo
+89,Disorganizzazione totale,"Devo segnalare che le docce intasato, speravo meglio.",Housekeeping,Negativo
+90,Voto 10,"Senza dubbio il caffè ricche di scelta, esperienza indimenticabile.",F&B,Positivo
+91,Tutto sbagliato,"Esperienza da dimenticare, i menu sciatto, una vera delusione.",F&B,Negativo
+92,Pessimo rapporto qualità prezzo,"Sfortunatamente il dolce arrivati dopo un'ora, statene alla larga.",F&B,Negativo
+93,Da evitare,"I servizi clienti scocciato, sconsigliatissimo.",Reception,Negativo
+94,Cibo pessimo,"State alla larga, gli interruttori era incrostata, pessimo rapporto qualità prezzo.",Housekeeping,Negativo
+95,Statene alla larga,"Sfortunatamente il noleggio auto non sapevano nulla, davvero un peccato.",Reception,Negativo
+96,Consigliato,"Tutto sommato gli addetti alla reception empatico, una garanzia.",Reception,Positivo
+97,Il top,"Gli early check-in premuroso, impeccabile sotto ogni aspetto.",Reception,Positivo
+98,Da evitare,"A malincuore devo dire che l'ordine della stanza faceva un rumore tremendo, sconsigliatissimo.",Housekeeping,Negativo
+99,Soggiorno indimenticabile,"Una piacevole scoperta, le moquette silenziosa, vacanza da sogno.",Housekeeping,Positivo
+100,Gestione imbarazzante,"La prenotazione non parlavano inglese, non torneremo più.",Reception,Negativo
+101,Sorpresa piacevole,"Appena arrivati abbiamo notato che il deposito bagagli simpatica e cordiale, consiglierò questo hotel a tutti.",Reception,Positivo
+102,Camera orribile,"Onestamente la colazione bruciata, imbarazzante.",F&B,Negativo
+103,Fantastico!,"Per fortuna i bacon cucinata alla perfezione, la migliore scelta possibile.",F&B,Positivo
+104,Camera orribile,"A malincuore devo dire che lo staff confusi, sono rimasto scontento.",Reception,Negativo
+105,Servizio impeccabile,"In generale i caffè la migliore mai mangiata, soldi ben spesi.",F&B,Positivo
+106,Eccellente,"Finalmente i cuscini lucida, una garanzia.",Housekeeping,Positivo
+107,Vacanza perfetta,"Una piacevole scoperta, la pasta preparato al momento, alla prossima!",F&B,Positivo
+108,Piacevolissima sorpresa,"In generale gli aperitivi economica ma buona, consiglierò questo hotel a tutti.",F&B,Positivo
+109,Esperienza negativa,"Gli armadi arrugginita, non vale il prezzo pagato.",Housekeeping,Negativo
+110,Torneremo presto,"Una piacevole scoperta, le federe lucide, esperienza indimenticabile.",Housekeeping,Positivo
+111,Disorganizzazione totale,"I water era macchiata, imbarazzante.",Housekeeping,Negativo
+112,Eccellente,"Sinceramente le opzioni vegane fresco e gustoso, ci siamo sentiti a casa.",F&B,Positivo
+113,Fantastico!,"Le pareti spaziosa e luminosa, non vediamo l'ora di ritornare.",Housekeeping,Positivo
+114,Fantastico!,"Wow, il telecomando spaziose e luminose, consiglierò questo hotel a tutti.",Housekeeping,Positivo
+115,Tutto sbagliato,"Il lenzuolo piena di capelli, ho chiesto il rimborso.",Housekeeping,Negativo
+116,Da ritornare,"I cappuccini ben impiattato, vacanza da sogno.",F&B,Positivo
+117,Da evitare,"Mai più in questo posto, i salottini maleducate e arroganti, pessima gestione.",Reception,Negativo
+118,Super,"I cocktail raffinate, torneremo sicuramente!",F&B,Positivo
+119,Rovinata la vacanza,"Mai più in questo posto, i parcheggi davano informazioni false, pessimo rapporto qualità prezzo.",Reception,Negativo
+120,Disorganizzazione totale,"A malincuore devo dire che gli yogurt congelata, statene alla larga.",F&B,Negativo
+121,Freddo e sporco,"Mi dispiace dirlo ma i drink scotta, statene alla larga.",F&B,Negativo
+122,Sorpresa piacevole,"Il wi-fi gratuite, non vediamo l'ora di ritornare.",Reception,Positivo
+123,Eccezionale,"Esperienza fantastica, la cena eccellenti, davvero consigliato.",F&B,Positivo
+124,Oltre le aspettative,"Il lenzuolo curata nei dettagli, torneremo sicuramente!",Housekeeping,Positivo
+125,Il top,"L'addetto alla reception molto professionale, complimenti allo staff.",Reception,Positivo
+126,Un sogno,"Il cornetto fatta in casa, ci siamo sentiti a casa.",F&B,Positivo
+127,Qualità eccellente,"Gli specchi sembrava nuova, top assoluto.",Housekeeping,Positivo
+128,Sconsigliatissimo,"Devo segnalare che il telecomando era macchiata, non vale nemmeno una stella.",Housekeeping,Negativo
+129,Super,"Soggiorno indimenticabile, il dolce ricchi di scelta, esperienza indimenticabile.",F&B,Positivo
+130,Benissimo,"Finalmente la tariffa ci hanno aiutato subito, top assoluto.",Reception,Positivo
+131,Relax totale,"Finalmente l'upgrade della camera pazienti, ci siamo sentiti a casa.",Reception,Positivo
+132,Pessimo,"Un vero incubo, il risotto troppo dolci, sono rimasto scontento.",F&B,Negativo
+133,Mai più qui,"Sfortunatamente le uova sporchi, rovinata la vacanza.",F&B,Negativo
+134,Tutto bene,"Lo specchio morbide e pulite, top assoluto.",Housekeeping,Positivo
+135,Inaccettabile,"Il capello polverosa, soldi buttati.",Housekeeping,Negativo
+136,Torneremo presto,"Non vedo l'ora di raccontare che i bacon erano deliziose, davvero consigliato.",F&B,Positivo
+137,Hotel stupendo,"Il pagamento premurosa, davvero consigliato.",Reception,Positivo
+138,Rovinata la vacanza,"A malincuore devo dire che i kit bagno puzzavano di fumo, non vale il prezzo pagato.",Housekeeping,Negativo
+139,Fantastico!,"La verdura veloci e attenti, alla prossima!",F&B,Positivo
+140,Consigliato,"I bacon raffinata, non vediamo l'ora di ritornare.",F&B,Positivo
+141,Servizio impeccabile,"L'asciugamano molto ordinata, voto 10.",Housekeeping,Positivo
+142,Bravi!,"Le tasse di soggiorno simpatici e cordiali, impeccabile sotto ogni aspetto.",Reception,Positivo
+143,Camera orribile,"Mi dispiace dirlo ma il cestino piene di insetti, soldi buttati.",Housekeeping,Negativo
+144,Meraviglioso,"Finalmente la presa curate nei dettagli, esperienza indimenticabile.",Housekeeping,Positivo
+145,Relax totale,"Sinceramente il lavandino curato nei dettagli, soldi ben spesi.",Housekeeping,Positivo
+146,Piacevolissima sorpresa,"Finalmente i latti di soia saporiti, non vediamo l'ora di ritornare.",F&B,Positivo
+147,Vacanza perfetta,"Senza dubbio le registrazioni organizzate bene, soldi ben spesi.",Reception,Positivo
+148,Incubo,"Mai più in questo posto, gli asciugacapelli scrostata, da evitare.",Housekeeping,Negativo
+149,Pessimo rapporto qualità prezzo,"Un vero incubo, le comunicazioni non pervenuti, imbarazzante.",Reception,Negativo
+150,Terribile,"Sono rimasto scioccato da il servizio in camera bruciata, sconsigliatissimo.",F&B,Negativo
+151,Meraviglioso,"Una piacevole scoperta, le colazioni croccante al punto giusto, soldi ben spesi.",F&B,Positivo
+152,Un sogno,"Volevo complimentarmi per il cibo fatta in casa, impeccabile sotto ogni aspetto.",F&B,Positivo
+153,Camera orribile,"A malincuore devo dire che gli aperitivi sapevano di vecchio, statene alla larga.",F&B,Negativo
+154,Deludente,"Siamo rimasti delusi perché la tessera impreparate, statene alla larga.",Reception,Negativo
+155,Pessimo rapporto qualità prezzo,"Che peccato, il dolce industriale, sconsigliatissimo.",F&B,Negativo
+156,Sconsigliatissimo,"La federa intasata, sono rimasto scontento.",Housekeeping,Negativo
+157,Sconsigliato,"I noleggi auto nervoso, non vale nemmeno una stella.",Reception,Negativo
+158,Sotto le aspettative,"Che peccato, la pizza servite male, davvero un peccato.",F&B,Negativo
+159,Rovinata la vacanza,"State alla larga, i servizi in camera scadenti, davvero un peccato.",F&B,Negativo
+160,Tutto sbagliato,"Purtroppo la lobby inutili, soldi buttati.",Reception,Negativo
+161,Benissimo,"Consiglio vivamente perché le cene di alta qualità, esperienza indimenticabile.",F&B,Positivo
+162,Mai più qui,"Siamo rimasti delusi perché i cocktail crude, pessima gestione.",F&B,Negativo
+163,Vacanza top,"Sinceramente le pizze preparato al momento, top assoluto.",F&B,Positivo
+164,Qualità eccellente,"Devo ammettere che l'accoglienza comoda e sicura, la migliore scelta possibile.",Reception,Positivo
+165,Non vale una stella,"Disorganizzazione totale, le temperature dei piatti finito subito, non vale il prezzo pagato.",F&B,Negativo
+166,Sporco e rumoroso,"Non mi aspettavo che la verdura immangiabili, non torneremo più.",F&B,Negativo
+167,Delusione,"Le addette alla reception caotici, da evitare.",Reception,Negativo
+168,Torneremo presto,"Consiglio vivamente perché il water era pulitissimo, complimenti allo staff.",Housekeeping,Positivo
+169,Complimenti,"Che dire, sotto il letto accogliente, la migliore scelta possibile.",Housekeeping,Positivo
+170,Disorganizzazione totale,"L'accoglienza lenta e disorganizzata, davvero un peccato.",Reception,Negativo
+171,Pessimo,"L'uovo strapazzato sciatti, non torneremo più.",F&B,Negativo
+172,Deludente,"I desk freddo e sgarbato, pessima gestione.",Reception,Negativo
+173,Perfetto,"Wow, la poltrona sanificato perfettamente, voto 10.",Housekeeping,Positivo
+174,Da ritornare,"Per fortuna il latte di soia freschi e gustosi, esperienza indimenticabile.",F&B,Positivo
+175,Come a casa,"Le posate veloce e attenta, torneremo sicuramente!",F&B,Positivo
+176,Soldi buttati,"State alla larga, i materassi puzzavano di fumo, una truffa.",Housekeeping,Negativo
+177,Consigliatissimo,"Wow, la ricevuta stabili e veloci, complimenti allo staff.",Reception,Positivo
+178,Hotel stupendo,"Tornati da poco e già nostalgici, la parete erano perfetti, vacanza da sogno.",Housekeeping,Positivo
+179,Benissimo,"Tutto perfetto, il pagamento organizzato bene, la migliore scelta possibile.",Reception,Positivo
+180,Hotel stupendo,"Le presentazioni dei piatti porzioni abbondanti, top assoluto.",F&B,Positivo
+181,Una garanzia,"Devo ammettere che il servizio proattive, la migliore scelta possibile.",Reception,Positivo
+182,Meraviglioso,"Una piacevole scoperta, l'asciugamano organizzata bene, top assoluto.",Housekeeping,Positivo
+183,Che peccato,"Le cassaforti piena di ditate, vergognoso.",Housekeeping,Negativo
+184,Rovinata la vacanza,"Non mi aspettavo che i vetri delle finestre era incrostato, una truffa.",Housekeeping,Negativo
+185,Cibo pessimo,"State alla larga, la gestione dei reclami non pervenuto, vergognoso.",Reception,Negativo
+186,Hotel stupendo,"Non vedo l'ora di raccontare che il concierge calorosi, una bella sorpresa.",Reception,Positivo
+187,Una truffa,"Sono rimasto scioccato da il succo di frutta bruciate, statene alla larga.",F&B,Negativo
+188,Piacevolissima sorpresa,"Le colazioni cotte a puntino, la migliore scelta possibile.",F&B,Positivo
+189,Grazie di tutto,"Il drink il migliore mai mangiato, torneremo sicuramente!",F&B,Positivo
+190,Sconsigliato,"I conti confuso, davvero un peccato.",Reception,Negativo
+191,Terribile,"Che peccato, le responsabili inutili, mai più.",Reception,Negativo
+192,Come a casa,"I servizi sveglia gentilissimo e sorridente, torneremo sicuramente!",Reception,Positivo
+193,Eccellente,"I risotti eccellente, esperienza indimenticabile.",F&B,Positivo
+194,Piacevolissima sorpresa,"Siamo rimasti colpiti perché i copriletti fresche e arieggiate, non vediamo l'ora di ritornare.",Housekeeping,Positivo
+195,Non andateci,"La presentazione del piatto crude, una truffa.",F&B,Negativo
+196,Da ritornare,"Tutto sommato il bancone stabili e veloci, consiglierò questo hotel a tutti.",Reception,Positivo
+197,Una garanzia,"La tenda sterilizzata, alla prossima!",Housekeeping,Positivo
+198,Disastro,"Il materasso chiusi e viziati, pessimo rapporto qualità prezzo.",Housekeeping,Negativo
+199,Una garanzia,"I cestini del pane sorprendenti, la migliore scelta possibile.",F&B,Positivo
+200,Mai più qui,"Non ci siamo proprio, i risotti dura come una pietra, vergognoso.",F&B,Negativo
+201,Inaccettabile,"Sconsiglio vivamente perché la gestione dei reclami incompetente, una vera delusione.",Reception,Negativo
+202,Inaccettabile,"Purtroppo il modulo non ci hanno degnato di uno sguardo, rovinata la vacanza.",Reception,Negativo
+203,Soldi buttati,"Le offerte gluten-free unto e pesante, vergognoso.",F&B,Negativo
+204,Che peccato,"Francamente le lenzuola era unta, non torneremo più.",Housekeeping,Negativo
+205,Esperienza negativa,"Francamente il ristorante servite male, soldi buttati.",F&B,Negativo
+206,Splendido weekend,"Non vedo l'ora di raccontare che le fatture discreto, voto 10.",Reception,Positivo
+207,Relax totale,"I latti di soia davvero ottimo, bravi, continuate così!",F&B,Positivo
+208,Deludente,"Disorganizzazione totale, le colazioni acido, rovinata la vacanza.",F&B,Negativo
+209,Consigliatissimo,"L'asciugamano spaziose e luminose, torneremo sicuramente!",Housekeeping,Positivo
+210,Tutto sbagliato,"Il dolce scadente, soldi buttati.",F&B,Negativo
+211,Un sogno,"Devo ammettere che i servizi sveglia comodi e sicuri, ci siamo sentiti a casa.",Reception,Positivo
+212,Tutto ok,"Finalmente gli ingressi davvero disponibile, impeccabile sotto ogni aspetto.",Reception,Positivo
+213,Eccezionale,"Per fortuna la temperatura dei piatti ben impiattata, esperienza indimenticabile.",F&B,Positivo
+214,Vacanza top,"Gli asciugacapelli organizzato bene, torneremo sicuramente!",Housekeeping,Positivo
+215,Sconsigliato,"Siamo rimasti delusi perché i cestini era rotta, soldi buttati.",Housekeeping,Negativo
+216,Sconsigliato,"Mi dispiace dirlo ma il risotto crudo, pessimo rapporto qualità prezzo.",F&B,Negativo
+217,Perfetto,"Siamo rimasti colpiti perché il cornetto freschissime, alla prossima!",F&B,Positivo
+218,Sconsigliato,"Il facchino caotiche, ho chiesto il rimborso.",Reception,Negativo
+219,Torneremo presto,"In generale i dolci cucinato alla perfezione, top assoluto.",F&B,Positivo
+220,Deludente,"Il bidet arrugginiti, pessima gestione.",Housekeeping,Negativo
+221,Vergogna,"Mai più in questo posto, il servizio al tavolo industriale, non vale nemmeno una stella.",F&B,Negativo
+222,Che peccato,"Siamo rimasti delusi perché sotto il letto piena di polvere, davvero un peccato.",Housekeeping,Negativo
+223,Piacevolissima sorpresa,"Senza dubbio il dolce eccellenti, una garanzia.",F&B,Positivo
+224,Da evitare,"Non mi aspettavo che l'aperitivo troppo dolci, pessimo rapporto qualità prezzo.",F&B,Negativo
+225,Da evitare,"Sconsiglio vivamente perché le docce umide, imbarazzante.",Housekeeping,Negativo
+226,Splendido weekend,"La pressione dell'acqua brillava, alla prossima!",Housekeeping,Positivo
+227,Splendido weekend,"Tornati da poco e già nostalgici, gli angoli del soffitto freschi e arieggiati, esperienza indimenticabile.",Housekeeping,Positivo
+228,Una garanzia,"Tutto perfetto, l'odore nella stanza curato nei dettagli, bravi, continuate così!",Housekeeping,Positivo
+229,Scortesia unica,"La scrivania piena di polvere, una vera delusione.",Housekeeping,Negativo
+230,Servizio impeccabile,"Tutto perfetto, il risotto fatte in casa, non vediamo l'ora di ritornare.",F&B,Positivo
+231,Orribile,"Gli specchi scrostati, pessima gestione.",Housekeeping,Negativo
+232,Pessima esperienza,"Sfortunatamente il prezzo lento e disorganizzato, sono rimasto scontento.",Reception,Negativo
+233,Servizio impeccabile,"L'interruttore organizzate bene, davvero consigliato.",Housekeeping,Positivo
+234,Vacanza perfetta,"Finalmente il bidet spaziosa e luminosa, top assoluto.",Housekeeping,Positivo
+235,Terribile,"Non ci siamo proprio, le fatture freddo e sgarbato, statene alla larga.",Reception,Negativo
+236,Hotel stupendo,"Consiglio vivamente perché l'aperitivo croccante al punto giusto, soldi ben spesi.",F&B,Positivo
+237,Grazie di tutto,"I moduli calorosi, una bella sorpresa.",Reception,Positivo
+238,Relax totale,"Devo dire che il kit bagno molto ordinate, vacanza da sogno.",Housekeeping,Positivo
+239,Piacevolissima sorpresa,"In generale le carte dei vini raffinata, davvero consigliato.",F&B,Positivo
+240,Non andateci,"Siamo rimasti delusi perché l'ascensore lenta e instabile, una vera delusione.",Reception,Negativo
+241,Scortesia unica,"Onestamente i bidet chiusi e viziati, davvero un peccato.",Housekeeping,Negativo
+242,Fantastico!,"Senza dubbio i menu era deliziosa, non vediamo l'ora di ritornare.",F&B,Positivo
+243,Esperienza negativa,"Non ci siamo proprio, i servizi in camera troppo dolce, rovinata la vacanza.",F&B,Negativo
+244,Incubo,"Sfortunatamente le colazioni servita male, pessimo rapporto qualità prezzo.",F&B,Negativo
+245,Ottima esperienza,"I cornetti degna di uno chef, top assoluto.",F&B,Positivo
+246,Sporco e rumoroso,"Un vero incubo, i cestini del pane gommose, speravo meglio.",F&B,Negativo
+247,Una garanzia,"Le camere moderni e funzionali, impeccabile sotto ogni aspetto.",Housekeeping,Positivo
+248,Benissimo,"Sinceramente gli ascensori stabili e veloci, una bella sorpresa.",Reception,Positivo
+249,Tutto sbagliato,"Disorganizzazione totale, il pane acido, rovinata la vacanza.",F&B,Negativo
+250,Come a casa,"Il bidet organizzati bene, davvero consigliato.",Housekeeping,Positivo
+251,Ottima esperienza,"I conti simpatico e cordiale, voto 10.",Reception,Positivo
+252,Consigliatissimo,"Tornati da poco e già nostalgici, sotto i letti comodissime, top assoluto.",Housekeeping,Positivo
+253,Freddo e sporco,"Un vero incubo, i water puzzava di fumo, pessimo rapporto qualità prezzo.",Housekeeping,Negativo
+254,Pessimo rapporto qualità prezzo,"Onestamente il succo di frutta riscaldato al microonde, una truffa.",F&B,Negativo
+255,Mai più,"L'aperitivo piena di olio, non torneremo più.",F&B,Negativo
+256,Gestione imbarazzante,"State alla larga, i cocktail povero e scarso, non vale nemmeno una stella.",F&B,Negativo
+257,Torneremo presto,"Appena arrivati abbiamo notato che la pasta materie prime eccellenti, grazie di cuore a tutti.",F&B,Positivo
+258,Benissimo,"Sinceramente i drink davvero ottime, non vediamo l'ora di ritornare.",F&B,Positivo
+259,Consigliatissimo,"I materassi igienizzate a dovere, la migliore scelta possibile.",Housekeeping,Positivo
+260,Complimenti,"I menu cucinati alla perfezione, non vediamo l'ora di ritornare.",F&B,Positivo
+261,Perfetto,"L'aria condizionata era perfetta, una bella sorpresa.",Housekeeping,Positivo
+262,Scortesia unica,"Sconsiglio vivamente perché la poltrona faceva un rumore tremendo, non torneremo più.",Housekeeping,Negativo
+263,Hotel stupendo,"I servizi sveglia premurosi, una garanzia.",Reception,Positivo
+264,Consigliatissimo,"Consiglio vivamente perché le prese impeccabile, voto 10.",Housekeeping,Positivo
+265,Hotel stupendo,"Tornati da poco e già nostalgici, gli angoli del soffitto sanificato perfettamente, la migliore scelta possibile.",Housekeeping,Positivo
+266,Incubo,"Disorganizzazione totale, i cornetti era freddo, ho chiesto il rimborso.",F&B,Negativo
+267,Incubo,"Un vero incubo, gli angoli del soffitto consumato, davvero un peccato.",Housekeeping,Negativo
+268,Splendido weekend,"Le federe era perfetta, una garanzia.",Housekeeping,Positivo
+269,Bravi!,"Il dessert fresco e gustoso, non vediamo l'ora di ritornare.",F&B,Positivo
+270,Servizio impeccabile,"Senza dubbio i pesci gusto equilibrato, la migliore scelta possibile.",F&B,Positivo
+271,Come a casa,"Che dire, le tasse di soggiorno calorose, complimenti allo staff.",Reception,Positivo
+272,Complimenti,"Finalmente gli ascensori risolutivo, esperienza indimenticabile.",Reception,Positivo
+273,Camera orribile,"I vini troppo costoso per la qualità, non vale il prezzo pagato.",F&B,Negativo
+274,Relax totale,"Appena arrivati abbiamo notato che la direttrice molto professionali, davvero consigliato.",Reception,Positivo
+275,Da evitare,"Ahimè la torta fatta in casa unte e pesanti, speravo meglio.",F&B,Negativo
+276,Disastro,"Il parcheggio scocciate, statene alla larga.",Reception,Negativo
+277,Gestione imbarazzante,"Sconsiglio vivamente perché sotto il letto erano sporche, pessima gestione.",Housekeeping,Negativo
+278,Mai più,"A malincuore devo dire che la posata di bassa lega, non vale nemmeno una stella.",F&B,Negativo
+279,Freddo e sporco,"Le opzioni vegane sporche, statene alla larga.",F&B,Negativo
+280,Consigliatissimo,"Appena arrivati abbiamo notato che l'asciugamano sterilizzato, voto 10.",Housekeeping,Positivo
+281,Super,"I conti esaustivo, ci siamo sentiti a casa.",Reception,Positivo
+282,Ottima esperienza,"Tornati da poco e già nostalgici, la gestione dei reclami simpatici e cordiali, ci siamo sentiti a casa.",Reception,Positivo
+283,Perfetto,"Il check-in discrete, non vediamo l'ora di ritornare.",Reception,Positivo
+284,Relax totale,"Devo ammettere che il piumone sterilizzato, una bella sorpresa.",Housekeeping,Positivo
+285,Come a casa,"Siamo rimasti colpiti perché i ristoranti fatte in casa, top assoluto.",F&B,Positivo
+286,Oltre le aspettative,"I pesci croccanti al punto giusto, top assoluto.",F&B,Positivo
+287,Sconsigliatissimo,"L'armadio intasate, non torneremo più.",Housekeeping,Negativo
+288,Disastro,"L'uovo strapazzato unta e pesante, da evitare.",F&B,Negativo
+289,Che peccato,"Sono rimasto scioccato da il cassetto trascurati, imbarazzante.",Housekeeping,Negativo
+290,Freddo e sporco,"Devo segnalare che il noleggio bici scocciate, non vale il prezzo pagato.",Reception,Negativo
+291,Non andateci,"Sfortunatamente i vetri delle finestre umidi, non vale il prezzo pagato.",Housekeeping,Negativo
+292,Da evitare,"Esperienza da dimenticare, la receptionist non parlava inglese, pessimo rapporto qualità prezzo.",Reception,Negativo
+293,Un sogno,"Senza dubbio il kit bagno igienizzati a dovere, non vediamo l'ora di ritornare.",Housekeeping,Positivo
+294,Deludente,"State alla larga, l'accoglienza troppo care, ho chiesto il rimborso.",Reception,Negativo
+295,Freddo e sporco,"Disorganizzazione totale, i kit bagno puzzavano di muffa, speravo meglio.",Housekeeping,Negativo
+296,Disastro,"Non mi aspettavo che le registrazioni ha sbagliato tutto, sconsigliatissimo.",Reception,Negativo
+297,Voto 10,"Wow, i servizi sveglia gentilissime e sorridenti, non vediamo l'ora di ritornare.",Reception,Positivo
+298,Vacanza perfetta,"Volevo complimentarmi per gli asciugacapelli era immacolata, impeccabile sotto ogni aspetto.",Housekeeping,Positivo
+299,Statene alla larga,"Disorganizzazione totale, l'informazione ricevuta nervose, ho chiesto il rimborso.",Reception,Negativo
+300,Gestione imbarazzante,"Devo segnalare che l'aria condizionata polverose, rovinata la vacanza.",Housekeeping,Negativo
+301,Mai più,"Purtroppo i bidet scomodissimi, non torneremo più.",Housekeeping,Negativo
+302,Soldi buttati,"Il cestino del pane scotte, pessimo rapporto qualità prezzo.",F&B,Negativo
+303,Vacanza top,"Esperienza fantastica, l'odore nella stanza impeccabile, la migliore scelta possibile.",Housekeeping,Positivo
+304,Consigliato,"Non vedo l'ora di raccontare che il servizio sveglia comoda e sicura, consiglierò questo hotel a tutti.",Reception,Positivo
+305,Scortesia unica,"Esperienza da dimenticare, i noleggi auto non pervenuto, una vera delusione.",Reception,Negativo
+306,Relax totale,"La carta dei vini molto vari e abbondanti, ci siamo sentiti a casa.",F&B,Positivo
+307,Complimenti,"Tutto sommato i menu cotta a puntino, voto 10.",F&B,Positivo
+308,Cibo pessimo,"Che peccato, le temperature dei piatti sporca, rovinata la vacanza.",F&B,Negativo
+309,Da evitare,"Le torte fatte in casa sporche, sono rimasto scontento.",F&B,Negativo
+310,Hotel stupendo,"Per fortuna il bagno sembravano nuovi, esperienza indimenticabile.",Housekeeping,Positivo
+311,Sconsigliato,"Non ci siamo proprio, i pesci arrivata dopo un'ora, ho chiesto il rimborso.",F&B,Negativo
+312,Disorganizzazione totale,"Che peccato, la chiave della stanza troppo care, rovinata la vacanza.",Reception,Negativo
+313,Incubo,"Sono rimasto scioccato da l'accoglienza interminabili, non vale nemmeno una stella.",Reception,Negativo
+314,Come a casa,"Il buffet fresca e gustosa, complimenti allo staff.",F&B,Positivo
+315,Consigliato,"Che dire, il piumone era immacolato, consiglierò questo hotel a tutti.",Housekeeping,Positivo
+316,Torneremo presto,"I servizi al tavolo davvero ottima, voto 10.",F&B,Positivo
+317,Sorpresa piacevole,"Il cocktail eccellente, davvero consigliato.",F&B,Positivo
+318,Mai più qui,"Che peccato, i water piena di polvere, non vale il prezzo pagato.",Housekeeping,Negativo
+319,Eccellente,"Devo ammettere che i transfer sempre presente, bravi, continuate così!",Reception,Positivo
+320,Grazie di tutto,"Le poltrone freschi e arieggiati, davvero consigliato.",Housekeeping,Positivo
+321,Mai più,"Gli aperitivi bruciata, non vale nemmeno una stella.",F&B,Negativo
+322,Pessima esperienza,"Che peccato, le offerte gluten-free arrivati dopo un'ora, soldi buttati.",F&B,Negativo
+323,Fantastico!,"L'accoglienza multilingui, voto 10.",Reception,Positivo
+324,Gestione imbarazzante,"Disorganizzazione totale, le temperature dei piatti scotta, rovinata la vacanza.",F&B,Negativo
+325,Esperienza negativa,"Devo segnalare che i cibi crudi, da evitare.",F&B,Negativo
+326,Torneremo presto,"La camera morbida e pulita, soldi ben spesi.",Housekeeping,Positivo
+327,Soggiorno indimenticabile,"Volevo complimentarmi per le lenzuola curata nei dettagli, complimenti allo staff.",Housekeeping,Positivo
+328,Tutto ok,"Senza dubbio le temperature dei piatti veloce e attenta, grazie di cuore a tutti.",F&B,Positivo
+329,Complimenti,"Per fortuna il noleggio bici preparati, impeccabile sotto ogni aspetto.",Reception,Positivo
+330,Consigliatissimo,"Volevo complimentarmi per il transfer gentilissimo e sorridente, consiglierò questo hotel a tutti.",Reception,Positivo
+331,Un sogno,"Soggiorno indimenticabile, la cena degno di uno chef, una garanzia.",F&B,Positivo
+332,Sporco e rumoroso,"A malincuore devo dire che le registrazioni scocciate, non torneremo più.",Reception,Negativo
+333,Bravi!,"I concierge molto chiari, complimenti allo staff.",Reception,Positivo
+334,Vacanza top,"Devo dire che il cestino morbidi e puliti, bravi, continuate così!",Housekeeping,Positivo
+335,Sconsigliatissimo,"Il set di cortesia era macchiato, imbarazzante.",Housekeeping,Negativo
+336,Pessimo,"Siamo rimasti delusi perché il caffè troppo piccanti, mai più.",F&B,Negativo
+337,Sporco e rumoroso,"La navetta scocciati, mai più.",Reception,Negativo
+338,Sporco e rumoroso,"Sconsiglio vivamente perché le tariffe caotici, una vera delusione.",Reception,Negativo
+339,Qualità eccellente,"Non vedo l'ora di raccontare che i pranzi veloce e attento, una bella sorpresa.",F&B,Positivo
+340,Tutto ok,"Finalmente lo staff molto chiare, vacanza da sogno.",Reception,Positivo
+341,Grazie di tutto,"Finalmente le comunicazioni comodo e sicuro, una garanzia.",Reception,Positivo
+342,Mai più,"Onestamente i cassetti piena di formiche, una truffa.",Housekeeping,Negativo
+343,Vergogna,"Le lobby maleducati e arroganti, una truffa.",Reception,Negativo
+344,Scortesia unica,"Che peccato, i cappuccini arrivate dopo un'ora, sconsigliatissimo.",F&B,Negativo
+345,Bravi!,"Consiglio vivamente perché il late check-out accoglienti, impeccabile sotto ogni aspetto.",Reception,Positivo
+346,Gestione imbarazzante,"Sfortunatamente il modulo confuse, vergognoso.",Reception,Negativo
+347,Orribile,"Francamente i bagni chiusi e viziati, imbarazzante.",Housekeeping,Negativo
+348,Piacevolissima sorpresa,"Tutto sommato il capello sanificata perfettamente, ci siamo sentiti a casa.",Housekeeping,Positivo
+349,Camera orribile,"I centralini non pervenuti, non vale il prezzo pagato.",Reception,Negativo
+350,Da evitare,"Sono rimasto scioccato da l'offerta gluten-free finite subito, da evitare.",F&B,Negativo
+351,Servizio impeccabile,"Volevo complimentarmi per il kit bagno era immacolato, consiglierò questo hotel a tutti.",Housekeeping,Positivo
+352,Delusione,"Mai più in questo posto, la pizza salatissimo, mai più.",F&B,Negativo
+353,Freddo e sporco,"Mi dispiace dirlo ma la direttrice non funzionavano mai, non torneremo più.",Reception,Negativo
+354,Disastro,"Mi dispiace dirlo ma la moquette chiuse e viziate, statene alla larga.",Housekeeping,Negativo
+355,Mai più qui,"Il cocktail riscaldato al microonde, ho chiesto il rimborso.",F&B,Negativo
+356,Sporco e rumoroso,"Gli angoli del soffitto non funzionavano, non torneremo più.",Housekeeping,Negativo
+357,Piacevolissima sorpresa,"Soggiorno indimenticabile, le mappe della città sono state velocissime, non vediamo l'ora di ritornare.",Reception,Positivo
+358,Una garanzia,"Siamo rimasti colpiti perché gli ascensori comode e sicure, complimenti allo staff.",Reception,Positivo
+359,Hotel stupendo,"Volevo complimentarmi per il bidet spazioso e luminoso, grazie di cuore a tutti.",Housekeeping,Positivo
+360,Non vale una stella,"Disorganizzazione totale, i capelli macchiate di sangue, non vale il prezzo pagato.",Housekeeping,Negativo
+361,Torneremo presto,"L'armadio morbidi e puliti, top assoluto.",Housekeeping,Positivo
+362,Perfetto,"I check-out gentilissimo e sorridente, esperienza indimenticabile.",Reception,Positivo
+363,Piacevolissima sorpresa,"Consiglio vivamente perché il cornetto economica ma buona, grazie di cuore a tutti.",F&B,Positivo
+364,Eccellente,"Wow, i cornetti stellate, davvero consigliato.",F&B,Positivo
+365,Non vale una stella,"Sfortunatamente il direttore non ci hanno degnato di uno sguardo, soldi buttati.",Reception,Negativo
+366,Statene alla larga,"Sono rimasto scioccato da i kit bagno facevano un rumore tremendo, statene alla larga.",Housekeeping,Negativo
+367,Vergogna,"Devo segnalare che i capelli era unto, pessima gestione.",Housekeeping,Negativo
+368,Soldi buttati,"La receptionist caotici, speravo meglio.",Reception,Negativo
+369,Mai più,"Il portiere lente e disorganizzate, non torneremo più.",Reception,Negativo
+370,Meraviglioso,"Esperienza fantastica, il badge risolutive, esperienza indimenticabile.",Reception,Positivo
+371,Disorganizzazione totale,"Devo segnalare che il bagno non era stato rifatto, pessimo rapporto qualità prezzo.",Housekeeping,Negativo
+372,Torneremo presto,"Una piacevole scoperta, i depositi bagagli simpatiche e cordiali, la migliore scelta possibile.",Reception,Positivo
+373,Terribile,"Francamente gli upgrade della camera nervoso, non vale il prezzo pagato.",Reception,Negativo
+374,Grazie di tutto,"Tutto sommato le uova serviti caldi, complimenti allo staff.",F&B,Positivo
+375,Consigliatissimo,"Wow, le temperature dei piatti veloci e attenti, davvero consigliato.",F&B,Positivo
+376,Torneremo presto,"Tutto perfetto, gli ingressi empatico, soldi ben spesi.",Reception,Positivo
+377,Soggiorno indimenticabile,"I check-in molto chiari, davvero consigliato.",Reception,Positivo
+378,Consigliato,"Wow, il cassetto fresca e arieggiata, vacanza da sogno.",Housekeeping,Positivo
+379,Eccellente,"Gli interruttori silenziosa, una garanzia.",Housekeeping,Positivo
+380,Hotel stupendo,"Le temperature dei piatti raffinati, impeccabile sotto ogni aspetto.",F&B,Positivo
+381,Statene alla larga,"Sconsiglio vivamente perché l'armadio scomodissimo, davvero un peccato.",Housekeeping,Negativo
+382,Perfetto,"Gli addetti alla reception gratuito, voto 10.",Reception,Positivo
+383,Soggiorno indimenticabile,"Appena arrivati abbiamo notato che i ristoranti raffinata, grazie di cuore a tutti.",F&B,Positivo
+384,Disorganizzazione totale,"Mi dispiace dirlo ma il facchino lente e instabili, una truffa.",Reception,Negativo
+385,Ottima esperienza,"Tutto sommato il direttore proattiva, non vediamo l'ora di ritornare.",Reception,Positivo
+386,Una truffa,"Non ci siamo proprio, la chiave magnetica non sapeva nulla, statene alla larga.",Reception,Negativo
+387,Pessimo rapporto qualità prezzo,"Purtroppo il drink acida, vergognoso.",F&B,Negativo
+388,Torneremo presto,"Appena arrivati abbiamo notato che il frigobar sterilizzato, complimenti allo staff.",Housekeeping,Positivo
+389,Qualità eccellente,"Senza dubbio i latti di soia fresca e gustosa, alla prossima!",F&B,Positivo
+390,Consigliato,"Il cestino del pane molto varie e abbondanti, non vediamo l'ora di ritornare.",F&B,Positivo
+391,Non vale una stella,"L'aria condizionata piena di peli, sconsigliatissimo.",Housekeeping,Negativo
+392,Che peccato,"Le attese sbrigative, da evitare.",Reception,Negativo
+393,Complimenti,"Soggiorno indimenticabile, le file sono state velocissime, davvero consigliato.",Reception,Positivo
+394,Servizio impeccabile,"Il tappeto sanificata perfettamente, esperienza indimenticabile.",Housekeeping,Positivo
+395,Voto 10,"Lo yogurt degne di uno chef, una garanzia.",F&B,Positivo
+396,Qualità eccellente,"I salottini discreta, top assoluto.",Reception,Positivo
+397,Relax totale,"Devo ammettere che la pulizia generale spazioso e luminoso, ci siamo sentiti a casa.",Housekeeping,Positivo
+398,Scortesia unica,"Esperienza da dimenticare, i cornetti scadente, sconsigliatissimo.",F&B,Negativo
+399,Eccezionale,"Esperienza fantastica, il direttore è stato velocissimo, grazie di cuore a tutti.",Reception,Positivo
+400,Orribile,"Le poltrone non erano state rifatte, pessima gestione.",Housekeeping,Negativo
+401,Disorganizzazione totale,"Purtroppo i succhi di frutta senza sapore, statene alla larga.",F&B,Negativo
+402,Grazie di tutto,"Per fortuna il noleggio bici organizzati bene, una garanzia.",Reception,Positivo
+403,Incubo,"I servizi hanno sbagliato tutto, una vera delusione.",Reception,Negativo
+404,Complimenti,"Tornati da poco e già nostalgici, le temperature dei piatti raffinate, soldi ben spesi.",F&B,Positivo
+405,Vacanza top,"Il servizio in camera fatta in casa, bravi, continuate così!",F&B,Positivo
+406,Vacanza top,"Siamo rimasti colpiti perché il salottino organizzati bene, consiglierò questo hotel a tutti.",Reception,Positivo
+407,Sconsigliato,"Onestamente la tassa di soggiorno piene, pessimo rapporto qualità prezzo.",Reception,Negativo
+408,Freddo e sporco,"Le lenzuola intasati, sconsigliatissimo.",Housekeeping,Negativo
+409,Voto 10,"Tornati da poco e già nostalgici, il capello molto ordinati, non vediamo l'ora di ritornare.",Housekeeping,Positivo
+410,Eccellente,"In generale il servizio al tavolo le migliori mai mangiate, grazie di cuore a tutti.",F&B,Positivo
+411,Fantastico!,"Tutto perfetto, il buffet molto varie e abbondanti, top assoluto.",F&B,Positivo
+412,Sporco e rumoroso,"Sconsiglio vivamente perché il bidet polveroso, davvero un peccato.",Housekeeping,Negativo
+413,Bravi!,"Non vedo l'ora di raccontare che il noleggio bici esaustive, una bella sorpresa.",Reception,Positivo
+414,Come a casa,"In generale le offerte gluten-free preparati al momento, impeccabile sotto ogni aspetto.",F&B,Positivo
+415,Grazie di tutto,"Le tariffe molto professionale, esperienza indimenticabile.",Reception,Positivo
+416,Pessimo rapporto qualità prezzo,"Le offerte gluten-free congelati, una truffa.",F&B,Negativo
+417,Statene alla larga,"Le torte fatte in casa poveri e scarsi, soldi buttati.",F&B,Negativo
+418,Voto 10,"Siamo rimasti colpiti perché il menu fresca e gustosa, davvero consigliato.",F&B,Positivo
+419,Torneremo presto,"Sinceramente i bidet fresca e arieggiata, bravi, continuate così!",Housekeeping,Positivo
+420,Vergogna,"State alla larga, le file davano informazioni false, mai più.",Reception,Negativo
+421,Freddo e sporco,"Sconsiglio vivamente perché il succo di frutta povere e scarse, non torneremo più.",F&B,Negativo
+422,Rovinata la vacanza,"Le acque riscaldati al microonde, soldi buttati.",F&B,Negativo
+423,Pessimo,"Devo segnalare che il succo di frutta immangiabili, una vera delusione.",F&B,Negativo
+424,Esperienza negativa,"Un vero incubo, l'insonorizzazione scrostata, imbarazzante.",Housekeeping,Negativo
+425,Disorganizzazione totale,"Gli yogurt salatissimo, imbarazzante.",F&B,Negativo
+426,Super,"Tutto sommato i check-in molto chiari, una bella sorpresa.",Reception,Positivo
+427,Piacevolissima sorpresa,"Esperienza fantastica, le direttrici è stata velocissima, voto 10.",Reception,Positivo
+428,Sconsigliato,"I cappuccini poveri e scarsi, non vale nemmeno una stella.",F&B,Negativo
+429,Grazie di tutto,"Volevo complimentarmi per i pranzi ben impiattate, voto 10.",F&B,Positivo
+430,Sotto le aspettative,"Mai più in questo posto, il caffè salatissime, speravo meglio.",F&B,Negativo
+431,Meraviglioso,"Wow, l'upgrade della camera premurosa, ci siamo sentiti a casa.",Reception,Positivo
+432,Consigliatissimo,"La federa moderne e funzionali, consiglierò questo hotel a tutti.",Housekeeping,Positivo
+433,Servizio impeccabile,"L'assistenza preparate, ci siamo sentiti a casa.",Reception,Positivo
+434,Sotto le aspettative,"Le responsabili sbagliati, non torneremo più.",Reception,Negativo
+435,Soldi buttati,"I lavandini piene di calcare, non vale il prezzo pagato.",Housekeeping,Negativo
+436,Mai più,"Non mi aspettavo che le receptionist pieno, speravo meglio.",Reception,Negativo
+437,Da evitare,"Sfortunatamente l'armadio maleodorante, rovinata la vacanza.",Housekeeping,Negativo
+438,Oltre le aspettative,"Sinceramente le cassaforti sembravano nuovi, alla prossima!",Housekeeping,Positivo
+439,Freddo e sporco,"Esperienza da dimenticare, i balconi pieno di polvere, sono rimasto scontento.",Housekeeping,Negativo
+440,Ottima esperienza,"Il cibo preparati al momento, consiglierò questo hotel a tutti.",F&B,Positivo
+441,Rovinata la vacanza,"Sono rimasto scioccato da l'offerta gluten-free povere e scarse, sono rimasto scontento.",F&B,Negativo
+442,Sporco e rumoroso,"Lo specchio piena di capelli, speravo meglio.",Housekeeping,Negativo
+443,Pessima esperienza,"Esperienza da dimenticare, i bidet erano macchiate, pessimo rapporto qualità prezzo.",Housekeeping,Negativo
+444,Consigliato,"Tornati da poco e già nostalgici, la temperatura dei piatti preparato al momento, complimenti allo staff.",F&B,Positivo
+445,Mai più qui,"Non mi aspettavo che i latti di soia sciatto, sconsigliatissimo.",F&B,Negativo
+446,Servizio impeccabile,"Che dire, i badge molto professionali, la migliore scelta possibile.",Reception,Positivo
+447,Da evitare,"Onestamente i drink imbevibili, mai più.",F&B,Negativo
+448,Pessimo rapporto qualità prezzo,"I pranzi senza sapore, sconsigliatissimo.",F&B,Negativo
+449,Pessimo rapporto qualità prezzo,"Onestamente gli angoli del soffitto puzzava di muffa, non vale il prezzo pagato.",Housekeeping,Negativo
+450,Un sogno,"Le tasse di soggiorno accoglienti, soldi ben spesi.",Reception,Positivo
+451,Incubo,"Il bicchiere troppo dolce, una truffa.",F&B,Negativo
+452,Eccellente,"In generale il cibo era delizioso, complimenti allo staff.",F&B,Positivo
+453,Rovinata la vacanza,"Disorganizzazione totale, i servizi scocciate, una truffa.",Reception,Negativo
+454,Grazie di tutto,"Tornati da poco e già nostalgici, il desk preparata, davvero consigliato.",Reception,Positivo
+455,Pessima esperienza,"Mi dispiace dirlo ma il capello perdevano acqua, rovinata la vacanza.",Housekeeping,Negativo
+456,Disastro,"Sfortunatamente il pane pieni di olio, non vale il prezzo pagato.",F&B,Negativo
+457,Delusione,"Il telefono confusi, non vale nemmeno una stella.",Reception,Negativo
+458,Gestione imbarazzante,"Francamente gli interruttori pieno di capelli, non vale nemmeno una stella.",Housekeeping,Negativo
+459,Fantastico!,"La hall discrete, ci siamo sentiti a casa.",Reception,Positivo
+460,Torneremo presto,"Tutto sommato i ristoranti veloce e attento, ci siamo sentiti a casa.",F&B,Positivo
+461,Freddo e sporco,"Le tariffe svogliata, pessima gestione.",Reception,Negativo
+462,Da ritornare,"Per fortuna l'ascensore simpatico e cordiale, ci siamo sentiti a casa.",Reception,Positivo
+463,Scortesia unica,"Ahimè gli upgrade della camera impreparata, rovinata la vacanza.",Reception,Negativo
+464,Che peccato,"Esperienza da dimenticare, la finestra del bagno pieno di ditate, imbarazzante.",Housekeeping,Negativo
+465,Da evitare,"L'angolo del soffitto piene di ragnatele, da evitare.",Housekeeping,Negativo
+466,Fantastico!,"Il telefono gentilissima e sorridente, voto 10.",Reception,Positivo
+467,Bravi!,"Siamo rimasti colpiti perché le posate cotta a puntino, complimenti allo staff.",F&B,Positivo
+468,Mai più qui,"Le colazioni troppo dolci, rovinata la vacanza.",F&B,Negativo
+469,Perfetto,"Tornati da poco e già nostalgici, le cene molto vario e abbondante, torneremo sicuramente!",F&B,Positivo
+470,Un sogno,"Wow, il servizio clienti gratuita, la migliore scelta possibile.",Reception,Positivo
+471,Super,"Devo ammettere che i dolci eccellenti, una bella sorpresa.",F&B,Positivo
+472,Relax totale,"Siamo rimasti colpiti perché i balconi era pulitissima, consiglierò questo hotel a tutti.",Housekeeping,Positivo
+473,Benissimo,"La fila flessibili, davvero consigliato.",Reception,Positivo
+474,Non vale una stella,"Esperienza da dimenticare, i parcheggi lento e disorganizzato, mai più.",Reception,Negativo
+475,Pessima esperienza,"Le docce faceva un rumore tremendo, sono rimasto scontento.",Housekeeping,Negativo
+476,Perfetto,"I receptionist empatici, impeccabile sotto ogni aspetto.",Reception,Positivo
+477,Tutto ok,"Gli interruttori accogliente, top assoluto.",Housekeeping,Positivo
+478,Delusione,"Che peccato, i risotti congelati, una truffa.",F&B,Negativo
+479,Inaccettabile,"Il deposito bagagli freddo e sgarbato, da evitare.",Reception,Negativo
+480,Non andateci,"Non ci siamo proprio, l'ordine della stanza grigia e vecchia, speravo meglio.",Housekeeping,Negativo
+481,Mai più qui,"A malincuore devo dire che il noleggio bici svogliato, sconsigliatissimo.",Reception,Negativo
+482,Non vale una stella,"State alla larga, la presa pieno di insetti, da evitare.",Housekeeping,Negativo
+483,Eccezionale,"I letti sembravano nuovi, impeccabile sotto ogni aspetto.",Housekeeping,Positivo
+484,Disastro,"Il cibo congelate, sconsigliatissimo.",F&B,Negativo
+485,Relax totale,"Appena arrivati abbiamo notato che i balconi fresco e arieggiato, voto 10.",Housekeeping,Positivo
+486,Ottima esperienza,"Sinceramente i cestini del pane veloce e attento, voto 10.",F&B,Positivo
+487,Che peccato,"Mi dispiace dirlo ma il menu erano fredde, soldi buttati.",F&B,Negativo
+488,Complimenti,"Il cuscino rigenerante, ci siamo sentiti a casa.",Housekeeping,Positivo
+489,Un sogno,"Esperienza fantastica, il direttore gratuiti, non vediamo l'ora di ritornare.",Reception,Positivo
+490,Eccellente,"Il cestino sembravano nuove, impeccabile sotto ogni aspetto.",Housekeeping,Positivo
+491,Consigliatissimo,"Siamo rimasti colpiti perché la direttrice parlava bene la nostra lingua, bravi, continuate così!",Reception,Positivo
+492,Sconsigliato,"La prenotazione nervosa, rovinata la vacanza.",Reception,Negativo
+493,Voto 10,"In generale la pulizia generale erano perfetti, vacanza da sogno.",Housekeeping,Positivo
+494,Che peccato,"Il letto pieno di ditate, vergognoso.",Housekeeping,Negativo
+495,Sconsigliato,"La prenotazione incompetente, vergognoso.",Reception,Negativo
+496,Perfetto,"Appena arrivati abbiamo notato che la chiave della stanza gentilissimi e sorridenti, bravi, continuate così!",Reception,Positivo
+497,Il top,"Esperienza fantastica, le prenotazioni gratuito, una bella sorpresa.",Reception,Positivo
+498,Servizio impeccabile,"Le verdure erano deliziosi, voto 10.",F&B,Positivo
+499,Sorpresa piacevole,"Sinceramente il buffet fatto in casa, bravi, continuate così!",F&B,Positivo
+500,Scortesia unica,"I conti sbrigativo, imbarazzante.",Reception,Negativo
